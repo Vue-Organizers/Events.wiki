@@ -16,3 +16,5 @@ Attendees: Subwaytime, Naito, SybrenW, Adrien Montagu, Joe S., Mohamed, Rob Axel
 * Discussing about the way for community to contribute to issue. On me I will try to come back to you with some information on the next months.
 
 * Precision that the next Thursday meeting is for preparing the global event of April and not the event itself.
+
+* Agreed that we wanted the next meeting to be on a Saturday instead, which also is inline with doodle wishes. Propose next meeting to be 21.03 at 20:00 CET
