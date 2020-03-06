@@ -1,0 +1,14 @@
+## Meeting on 2020-03-06T19:00:00+00:00 to 2020-03-06T20:00:00+00:00:
+
+* Creating an github oragnization to start sharing presentation as no one here want to create a repo on the vue organization or on the Vue Meet up organisation
+* https://github.com/Vue-Organizers
+
+* Just send your email here and you will be addes as owner to feel free to add things.
+
+* Creating the Events repository to start sharing presentation. Feel free to start and starting writing github template and README
+
+* Creating a wiki on the Events repository to keep track od decision and meeting.
+
+* Discussing about the way for community to contribute to issue. On me I will try to come back to you with some information on the next months.
+
+* Precision that the next Thursday meeting is for preparing the global event of April and not the event itself.
