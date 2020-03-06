@@ -1,5 +1,7 @@
 ## Meeting on 2020-03-06T19:00:00+00:00 to 2020-03-06T20:00:00+00:00:
 
+Attendees: Subwaytime, Naito, SybrenW, Adrien Montagu, Joe S., Mohamed, Rob Axelsen.
+
 * Started by stating the purpose of the meeting, and that it was a result of the great community day at Vue.js Amsterdam, and the suggestion to have regular meetings for community members and meetup organizers to keep in touch and collaborate
 
 * Creating an github oragnization to start sharing presentation as no one here want to create a repo on the vue organization or on the Vue Meet up organisation
