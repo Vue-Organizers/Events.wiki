@@ -2,6 +2,8 @@
 
 Attendees: Subwaytime, Naito, SybrenW, Adrien Montagu, Joe S., Mohamed, Rob Axelsen.
 
+Meeting recording: https://github.com/Vue-Organizers/Events/wiki/Meeting-notes-2020-03-06
+
 * Started by stating the purpose of the meeting, and that it was a result of the great community day at Vue.js Amsterdam, and the suggestion to have regular meetings for community members and meetup organizers to keep in touch and collaborate
 
 * Creating an github oragnization to start sharing presentation as no one here want to create a repo on the vue organization or on the Vue Meet up organisation
